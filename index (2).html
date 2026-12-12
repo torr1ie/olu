@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4efe8"><title>our little universe ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap');
+:root{--paper:#f4efe8;--ink:#292622;--muted:#817970;--rose:#b77f7b;--line:#ded5ca;--card:#faf7f2;--shadow:0 18px 55px #4c39200d}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Manrope, sans-serif}body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.15;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E")}
+.wrap{width:min(1040px,calc(100% - 38px));margin:auto}.top{display:flex;justify-content:space-between;align-items:center;padding:27px 0;border-bottom:1px solid var(--line);font:11px 'DM Mono';letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}.hero{padding:86px 0 74px;text-align:center}.eyebrow{font:11px 'DM Mono';letter-spacing:.2em;color:var(--rose);text-transform:uppercase}.hero h1{font:500 clamp(48px,9vw,100px)/.98 'Caveat',cursive;letter-spacing:-.055em;margin:23px 0 18px}.hero h1 em{color:var(--rose);font-weight:500}.sub{color:var(--muted);font-size:14px;line-height:1.8}.date{display:inline-block;margin-top:27px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:11px 22px;font:11px 'DM Mono';letter-spacing:.12em;color:var(--muted)}
+.nav{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:0 0 36px}.nav button,.btn{border:1px solid var(--line);background:transparent;color:var(--ink);padding:11px 15px;border-radius:30px;font:11px 'DM Mono';letter-spacing:.04em;cursor:pointer;transition:.2s}.nav button:hover,.nav button.active,.btn:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}main{padding-bottom:90px}.section{display:none;animation:fade .35s ease}.section.active{display:block}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.section-head{margin:0 0 25px}.kicker{font:10px 'DM Mono';color:var(--rose);letter-spacing:.17em;text-transform:uppercase}.section h2{font:500 clamp(36px,5vw,56px) 'Caveat',cursive;margin:8px 0}.lead{color:var(--muted);font-size:13px;line-height:1.8}.panel{background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);padding:clamp(22px,5vw,42px);border-radius:3px}.reason-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:22px}.reason{border:1px solid var(--line);padding:16px;background:#fff9f31c;min-height:75px;display:flex;gap:14px;align-items:flex-start;font-size:13px;line-height:1.6}.num{font:10px 'DM Mono';color:var(--rose);padding-top:3px}.letter{max-width:660px;margin:18px auto 0;background:#fbf8f2;border:1px solid var(--line);padding:30px 28px;line-height:1.95;font-size:14px;white-space:pre-line}.letter h3{font:500 27px 'Caveat',cursive;margin:0 0 18px}.letter p{margin:0 0 12px}.timeline{border-left:1px solid var(--line);margin:28px 0 0 8px;padding-left:25px}.event{position:relative;margin:0 0 28px}.event:before{content:"";position:absolute;left:-30px;top:5px;width:9px;height:9px;background:var(--rose);border-radius:50%}.event time{font:10px 'DM Mono';color:var(--rose)}.event h3{font:21px 'Playfair Display';margin:6px 0}.event p{font-size:13px;color:var(--muted);margin:0}.field{width:100%;border:1px solid var(--line);background:#fffaf4;padding:13px;font:13px Manrope;color:var(--ink);outline:none}.field:focus{border-color:var(--rose)}.stack{display:grid;gap:10px}.entry{padding:14px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.7}.entry small{display:block;font:10px 'DM Mono';color:var(--rose);margin-bottom:4px}.footer{text-align:center;border-top:1px solid var(--line);padding:25px 0 35px;color:var(--muted);font:10px 'DM Mono';letter-spacing:.1em}.note{font-size:11px;color:var(--muted);line-height:1.7;margin-top:18px}.counter{font:italic 24px 'Playfair Display';color:var(--rose)}
+
+/* soft romantic details */
+:root{--rose:#b77f8c;--paper:#f7f0ed;--card:#fffaf8;--line:#e7d8d6}
+.hero{position:relative}.hero:after{content:"✧  ♡  ✧";display:block;margin:26px auto 0;color:#c99aa2;letter-spacing:.8em;font-size:15px;opacity:.8}
+.panel{border-radius:14px;background:linear-gradient(145deg,#fffaf8,#fbf3f0)}
+.section h2{letter-spacing:.01em}.nav button{border-radius:9px}.nav button.active,.nav button:hover,.btn:hover{background:#a97883;border-color:#a97883;color:white}
+.widget-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}
+.widget{background:#fffaf8;border:1px solid var(--line);border-radius:13px;padding:18px;text-align:center;min-height:120px;display:flex;flex-direction:column;justify-content:center;gap:7px}
+.widget .wlabel{font:10px 'DM Mono';letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.widget strong{font:500 clamp(23px,4vw,34px) 'Playfair Display';color:var(--rose)}
+.widget small{font-size:11px;color:var(--muted);line-height:1.5}
+.daily-card{margin-top:14px;background:#f8eeee;border:1px dashed #d9b8bd;border-radius:13px;padding:20px;text-align:center}
+.daily-card .script{font:500 27px 'Caveat',cursive;color:#a97883}.daily-card p{font-size:13px;line-height:1.7}
+.letter-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.envelope{position:relative;min-height:170px;border:1px solid #dfc9c6;border-radius:12px;background:linear-gradient(145deg,#fffaf8,#f5e8e7);padding:20px 14px;cursor:pointer;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;transition:transform .2s,box-shadow .2s;color:var(--ink)}
+.envelope:hover{transform:translateY(-3px);box-shadow:0 12px 25px #79565b18}.envelope .seal{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#bd8791;color:#fff;font-size:19px;box-shadow:0 3px 8px #79565b22}
+.envelope strong{font:500 24px 'Caveat',cursive;color:#946b73}.envelope small{font:10px 'DM Mono';color:var(--muted);letter-spacing:.05em}
+.letter-modal{display:none;position:fixed;inset:0;background:#29262288;z-index:20;padding:18px;align-items:center;justify-content:center}.letter-modal.open{display:flex}.letter-paper{width:min(620px,100%);max-height:85vh;overflow:auto;background:#fffaf6;border:1px solid #e6d8d1;border-radius:15px;padding:clamp(24px,5vw,42px);box-shadow:0 24px 70px #21171944;line-height:1.9;font-size:14px;white-space:pre-line}.letter-paper h3{font:500 32px 'Caveat',cursive;color:#a97883;margin:0 0 18px}.letter-paper p{margin:0 0 13px}.close-letter{margin-top:12px}
+.clock-face{font:500 31px 'DM Mono'!important;letter-spacing:.05em}
+@media(max-width:600px){.widget-grid,.letter-grid{grid-template-columns:1fr 1fr}.envelope{min-height:150px;padding:14px 8px}.envelope strong{font-size:22px}}
+@media(max-width:600px){.hero{padding:64px 0 55px}.reason-grid{grid-template-columns:1fr}.top{font-size:9px}.nav{gap:6px}.nav button{padding:10px 12px;font-size:10px}.letter{padding:23px 19px}}
+
+/* moodboard */
+.moodboard-frame{background:#fffaf8;border:1px solid var(--line);border-radius:16px;padding:14px;min-height:280px;overflow:hidden}
+.moodboard-frame .pin-wrap{min-height:260px;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--muted);font-size:13px;line-height:1.8;padding:22px}
+.moodboard-frame a{color:var(--rose)}
+.moodboard-hint{margin-top:12px;font-size:11px;color:var(--muted);line-height:1.7}
+/* coupon tickets */
+.coupon-tools{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:18px 0}
+.coupon-count{font:11px 'DM Mono';color:var(--muted)}
+.coupon-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.coupon-ticket{position:relative;display:grid;grid-template-columns:1fr 54px;min-height:130px;text-align:left;border:1px solid #e4cdd0;border-radius:13px;overflow:hidden;background:linear-gradient(135deg,#fffaf8,#f5e8e8);color:var(--ink);cursor:pointer;padding:0;transition:transform .22s,box-shadow .22s}
+.coupon-ticket:hover{transform:translateY(-3px);box-shadow:0 12px 25px #79565b18}
+.coupon-main{padding:17px 16px;display:flex;flex-direction:column;justify-content:center;gap:7px;min-width:0}
+.coupon-cat{font:9px 'DM Mono';letter-spacing:.13em;text-transform:uppercase;color:#a97883}
+.coupon-title{font:500 22px/1.1 'Caveat',cursive;color:#815b65}
+.coupon-sub{font-size:10px;color:var(--muted);line-height:1.45}
+.coupon-stub{border-left:1px dashed #d5afb6;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;transform:none;font:9px 'DM Mono';letter-spacing:.16em;color:#a97883;text-transform:uppercase;background:#f7eeee}
+.coupon-number{position:absolute;top:8px;right:64px;font:9px 'DM Mono';color:#b78a91}
+.coupon-ticket.used{filter:grayscale(.45);opacity:.68;background:#f0e9e7}
+.coupon-ticket.used .coupon-stub{background:#eee7e5;color:#8b7778}
+.used-stamp{position:absolute;right:62px;bottom:9px;border:1px solid #a97883;color:#a97883;padding:3px 6px;font:9px 'DM Mono';letter-spacing:.1em;transform:rotate(-8deg)}
+.coupon-modal{display:none;position:fixed;inset:0;background:#29262299;z-index:40;padding:18px;align-items:center;justify-content:center}
+.coupon-modal.open{display:flex}
+.coupon-detail{position:relative;width:min(520px,100%);max-height:88vh;overflow:auto;background:linear-gradient(145deg,#fffaf8,#f7eceb);border:1px solid #e3c9ce;border-radius:17px;padding:clamp(24px,5vw,38px);box-shadow:0 24px 70px #21171944;text-align:center}
+.coupon-detail:before,.coupon-detail:after{content:"";position:absolute;left:50%;width:26px;height:26px;border-radius:50%;background:#29262299;transform:translateX(-50%)}
+.coupon-detail:before{top:-13px}.coupon-detail:after{bottom:-13px}
+.coupon-detail .detail-number{font:10px 'DM Mono';letter-spacing:.17em;color:#a97883}
+.coupon-detail h3{font:500 36px/1.1 'Caveat',cursive;color:#815b65;margin:15px 0}
+.coupon-detail p{font-size:13px;line-height:1.8;color:var(--muted);margin:0 auto 22px;max-width:380px}
+.coupon-actions{display:flex;gap:9px;justify-content:center;flex-wrap:wrap}
+.coupon-actions .btn{min-width:130px}
+.coupon-actions .use-btn{background:#a97883;color:white;border-color:#a97883}
+.coupon-actions .use-btn:disabled{background:#c9b8b8;border-color:#c9b8b8;cursor:not-allowed}
+.coupon-terms{font-size:10px;color:var(--muted);line-height:1.6;margin-top:16px}
+@media(max-width:600px){.coupon-grid{grid-template-columns:1fr}.coupon-ticket{min-height:118px}.coupon-title{font-size:24px}.moodboard-frame{padding:8px}}
+
+</style></head>
+<body><div class="wrap">
+<header class="top"><span>an archive of us</span><span>est. 12 / 12 / 2023</span></header>
+<section class="hero"><div class="eyebrow">a little world made for you</div><h1>our little<br><em>universe</em> ♡</h1><div class="sub">маленькое место, в котором собраны<br>все мои любимые мысли о тебе.</div><div class="date">12 DECEMBER 2023 — FOREVER, IN OUR OWN WAY</div></section>
+<nav class="nav" aria-label="Разделы"><button class="active" data-tab="home">home</button><button data-tab="reasons">100 reasons</button><button data-tab="letters">open when...</button><button data-tab="story">our story</button><button data-tab="someday">someday</button><button data-tab="journal">our journal</button><button data-tab="moodboard">moodboard</button><button data-tab="coupons">coupons</button></nav>
+<main>
+<section id="home" class="section active"><div class="panel" style="text-align:center"><div class="kicker">a note for you</div><h2 style="font-style:italic">to my favourite person</h2><p class="lead" style="max-width:490px;margin:15px auto 25px">три года нашей маленькой истории. здесь можно перечитывать письма, находить новые причины для улыбки и оставлять кусочки нашего общего мира.</p><div class="counter" id="days">три года и ещё много впереди ♡</div>
+<div class="widget-grid">
+<div class="widget"><span class="wlabel">since we met</span><strong id="met-days">—</strong><small>дней с 23 мая 2023 ♡</small></div>
+<div class="widget"><span class="wlabel">together</span><strong id="together-days">—</strong><small>дней с 12 декабря 2023</small></div>
+<div class="widget"><span class="wlabel">our little clock</span><strong class="clock-face" id="live-clock">--:--</strong><small id="clock-date">сейчас где-то в мире</small></div>
+<div class="widget"><span class="wlabel">next anniversary</span><strong id="anniversary-count">—</strong><small>дней до нашей даты ♡</small></div>
+</div>
+<div class="daily-card"><div class="script">a tiny task for today ✧</div><p id="daily-task">маленькое задание загружается...</p><small class="note">задание меняется автоматически каждый календарный день</small></div>
+<p class="note">это пространство создано с любовью и без единой совместной фотографии. потому что некоторые вещи лучше всего рассказываются словами.</p></div></section>
+<section id="reasons" class="section"><div class="section-head"><div class="kicker">a hundred little things</div><h2>100 reasons why i love you</h2><p class="lead">каждая причина — ещё одно маленькое напоминание.</p></div><div class="panel"><div class="lead" id="reason-progress"></div><div class="reason-grid" id="reason-grid"></div><p class="note">новые причины открываются автоматически по календарю: по 3 каждый день, начиная с 12 декабря 2026 года. дата общая для всех устройств, поэтому повторное открытие сайта не сбрасывает прогресс. ♡</p></div></section>
+<section id="letters" class="section"><div class="section-head"><div class="kicker">little letters, for different days</div><h2>open when...</h2><p class="lead">маленькие письма на случай, когда особенно нужны слова.</p></div><div class="letter-grid"><button class="envelope" type="button" data-letter="0"><span class="seal">♡</span><strong>open when you miss me</strong><small>tap to open · письмо 1</small></button><button class="envelope" type="button" data-letter="1"><span class="seal">♡</span><strong>open when you feel sad</strong><small>tap to open · письмо 2</small></button><button class="envelope" type="button" data-letter="2"><span class="seal">♡</span><strong>open when you doubt how much i love you</strong><small>tap to open · письмо 3</small></button><button class="envelope" type="button" data-letter="3"><span class="seal">♡</span><strong>open when we finally meet</strong><small>tap to open · письмо 4</small></button></div><div class="note">все письма закрыты. выбери конверт, чтобы прочитать его ♡</div><div class="letter-modal" id="letter-modal" role="dialog" aria-modal="true"><div class="letter-paper"><div id="letter-content"></div><button class="btn close-letter" id="close-letter" type="button">close letter ×</button></div></div></section>
+<section id="story" class="section"><div class="section-head"><div class="kicker">the beginning of us</div><h2>our story</h2><p class="lead">история, которая всё ещё пишется.</p></div><div class="panel"><div class="timeline"><div class="event"><time>23 MAY 2023</time><h3>the day we met</h3><p>день, когда наши пути впервые пересеклись.</p></div><div class="event"><time>12 DECEMBER 2023</time><h3>we became us ♡</h3><p>начало нашей истории.</p></div><div class="event"><time>12 DECEMBER 2026</time><h3>three years together</h3><p>три года маленьких моментов, разговоров и любви.</p></div></div><p class="note">сюда можно добавить ваши даты и личные воспоминания. пока оставила только известные мне события.</p></div></section>
+<section id="someday" class="section"><div class="section-head"><div class="kicker">a list of little dreams</div><h2>someday</h2><p class="lead">всё, что мы однажды обязательно захотим сделать вместе.</p></div><div class="panel"><form id="dream-form" class="stack"><input class="field" id="dream-input" placeholder="например: встретить вместе рассвет" maxlength="120" required><button class="btn" type="submit">add a little dream +</button></form><div id="dream-list" style="margin-top:20px"></div><p class="note">этот список сохраняется только в том браузере, где его заполняли. изменения не передаются другому человеку.</p></div></section>
+<section id="journal" class="section"><div class="section-head"><div class="kicker">notes from our days</div><h2>our shared journal</h2><p class="lead">маленькие записи, которые хочется сохранить.</p></div><div class="panel"><form id="journal-form" class="stack"><input class="field" id="journal-author" placeholder="кто оставил запись?" maxlength="40"><textarea class="field" id="journal-text" rows="3" placeholder="оставь здесь что-нибудь для нас..." maxlength="500" required></textarea><button class="btn" type="submit">save this note +</button></form><div id="journal-list" style="margin-top:20px"></div><p class="note">записи сохраняются только в том браузере, где их добавили. это личные заметки на устройстве, а не общий синхронизированный дневник.</p></div></section>
+<section id="moodboard" class="section"><div class="section-head"><div class="kicker">a collection of little things</div><h2>a little moodboard for you</h2><p class="lead">картинки, оттенки и детали, которые почему-то всегда напоминают мне о тебе.</p></div><div class="panel"><div class="moodboard-frame"><div class="pin-wrap" id="pinterest-board"><div><div style="font:500 29px 'Caveat',cursive;color:#a97883;margin-bottom:8px">your pinterest board ♡</div><p>сюда будет встроена твоя доска Pinterest.<br>пока ссылка не добавлена.</p><small>когда будешь готова, вставим ссылку в одну строку кода.</small></div></div></div><p class="moodboard-hint">доска будет отображаться прямо здесь, если Pinterest разрешит её встраивание. для этого доска должна быть публичной. ты сможешь обновлять её в Pinterest, а сайт будет подхватывать изменения без ручного добавления каждой картинки.</p></div></section>
+<section id="coupons" class="section"><div class="section-head"><div class="kicker">little promises & lovely privileges</div><h2>100 little coupons</h2><p class="lead">каждый билет — маленькая возможность попросить о чём-то приятном. выбирай, открывай и используй.</p></div><div class="panel"><div class="coupon-tools"><span class="coupon-count" id="coupon-progress">0 / 100 использовано</span><span class="coupon-count">one-time tickets · без срока годности ♡</span></div><div class="coupon-grid" id="coupon-grid"></div><p class="note">после использования купон помечается как использованный в этом браузере. без общей базы данных отметки не синхронизируются между устройствами.</p></div>
+<div class="coupon-modal" id="coupon-modal" role="dialog" aria-modal="true" aria-labelledby="coupon-detail-title"><div class="coupon-detail"><div class="detail-number" id="coupon-detail-number">COUPON 001 / 100</div><h3 id="coupon-detail-title">название купона</h3><p id="coupon-detail-desc"></p><div class="coupon-actions"><button class="btn use-btn" id="coupon-use" type="button">использовать ♡</button><button class="btn" id="coupon-close" type="button">закрыть</button></div><div class="coupon-terms" id="coupon-detail-status">купон можно использовать один раз.</div></div></div>
+</section>
+</main><footer class="footer">MADE OF LITTLE THINGS & A LOT OF LOVE · 12.12.2026</footer></div>
+<script>
+const reasons=[
+'за твою улыбку.','за твой смех.','за твой голос.','за твои глаза.','за то, как ты произносишь моё имя.','за твою манеру общения.','за твои маленькие привычки.','за твоё чувство юмора.','за то, что ты умеешь меня рассмешить.','за то, какая ты настоящая.','за то, что ты есть в моей жизни.','за то, что с тобой можно говорить обо всём.','за наши разговоры ни о чём.','за каждое твоё сообщение.','за твои милые реакции.','за то, как ты проявляешь заботу.','за то, что ты умеешь меня успокоить.','за то, что рядом с тобой я могу быть собой.','за то, что ты помнишь маленькие детали.','за то, что мне хочется делиться с тобой всем.','за твою доброту.','за твою нежность.','за твою искренность.','за твою индивидуальность.','за твой характер.','за твою эмоциональность.','за твою непосредственность.','за твою заботливость.','за твою уникальность.','за то, что ты именно такая, какая есть.','за каждое наше воспоминание.','за все наши смешные моменты.','за наши внутренние шутки.','за все ночные разговоры.','за наши маленькие традиции.','за то, что у нас есть своя маленькая вселенная.','за все моменты, когда мы не могли перестать смеяться.','за то, что даже обычный день с тобой становится особенным.','за всё, что мы уже пережили вместе.','за всё, что нам ещё предстоит.','за то, что я скучаю по тебе даже после недавнего разговора.','за то, что ты первое, о чём я иногда думаю утром.','за то, что мне хочется рассказывать тебе новости первой.','за то, что я радуюсь твоим сообщениям.','за то, что мне хочется узнавать тебя ещё больше.','за то, что ты умеешь делать мой день лучше.','за то, что мне важно твоё мнение.','за то, что я могу быть с тобой немного глупой.','за то, что мне комфортно молчать с тобой.','за то, что даже расстояние не делает тебя менее близкой.','за твою красоту.','за то, как ты выглядишь, когда улыбаешься.','за твои фотографии.','за твой взгляд.','за твои выражения лица.','за то, как ты выглядишь, когда увлечена чем-то.','за твой стиль.','за твою мимику.','за каждую твою случайную фотографию.','за то, что для меня ты самая особенная.','за то, что ты умеешь удивлять меня.','за то, что с тобой никогда не бывает совсем одинаково.','за твою способность находить радость в мелочах.','за то, что ты можешь быть одновременно серьёзной и смешной.','за твою смелость.','за твои мечты.','за твои интересы.','за то, как ты рассказываешь о том, что тебе нравится.','за то, что у тебя есть собственный взгляд на мир.','за то, что мне интересно узнавать тебя с каждым днём.','за то, что я могу доверять тебе.','за то, что ты умеешь выслушать.','за то, что ты не обязана быть идеальной.','за то, что рядом с тобой можно быть разной.','за то, что ты важна для меня во всех своих настроениях.','за то, что мне хочется поддерживать тебя.','за то, что я хочу видеть тебя счастливой.','за то, что мне небезразлично, как прошёл твой день.','за то, что я переживаю за тебя.','за то, что мне хочется заботиться о тебе.','за все наши «люблю».','за каждое твоё «скучаю».','за милые обращения.','за наши разговоры перед сном.','за сообщения, которые заставляют меня улыбаться.','за то, что мы можем обсуждать самые разные глупости.','за то, что у нас есть столько маленьких моментов, понятных только нам.','за то, что ты стала частью моей повседневности.','за то, что я могу представить с тобой будущее.','за то, что мне хочется создавать с тобой новые воспоминания.','за то, что я встретила именно тебя.','за то, что однажды мы начали нашу историю.','за каждый день с тобой.','за то, что спустя время я всё ещё влюбляюсь в тебя.','за то, что ты делаешь мою жизнь немного счастливее.','за то, что мне хочется однажды просыпаться рядом с тобой.','за все объятия, которые нас ещё ждут.','за наше будущее, которое мы ещё только будем создавать.','за то, что из всех людей в мире именно ты стала моим человеком.','за то, что ты умеешь сводить меня с ума одним взглядом 😈','просто за то, что ты — это ты. и я люблю тебя целиком.'
+];
+const startUTC=Date.UTC(2026,11,12);const now=new Date();const todayUTC=Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate());const elapsed=Math.floor((todayUTC-startUTC)/86400000);const unlocked=Math.min(100,Math.max(0,(elapsed+1)*3));document.getElementById('reason-progress').textContent=unlocked?`открыто ${unlocked} из 100 · следующие причины появятся завтра ♡`:'первые причины откроются 12 декабря 2026 года ♡';
+const grid=document.getElementById('reason-grid');reasons.forEach((r,i)=>{if(i<unlocked){const d=document.createElement('div');d.className='reason';d.innerHTML=`<span class="num">${String(i+1).padStart(2,'0')}</span><span></span>`;d.lastChild.textContent=r;grid.append(d)}});
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.section').forEach(s=>s.classList.toggle('active',s.id===b.dataset.tab));}));
+function load(key){try{return JSON.parse(localStorage.getItem(key)||'[]')}catch{return []}}function save(key,v){localStorage.setItem(key,JSON.stringify(v))}
+function renderDreams(){const box=document.getElementById('dream-list');box.innerHTML='';load('dreams').forEach((x,i)=>{const row=document.createElement('div');row.className='entry';const cb=document.createElement('input');cb.type='checkbox';cb.checked=x.done;cb.addEventListener('change',()=>{let a=load('dreams');a[i].done=cb.checked;save('dreams',a);renderDreams()});const t=document.createElement('span');t.textContent=' '+x.text;t.style.textDecoration=x.done?'line-through':'none';row.append(cb,t);box.append(row)})}
+document.getElementById('dream-form').addEventListener('submit',e=>{e.preventDefault();const input=document.getElementById('dream-input');let a=load('dreams');a.push({text:input.value,done:false});save('dreams',a);input.value='';renderDreams()});
+function renderJournal(){const box=document.getElementById('journal-list');box.innerHTML='';load('journal').slice().reverse().forEach(x=>{const d=document.createElement('div');d.className='entry';const s=document.createElement('small');s.textContent=x.date+' · '+x.author;const p=document.createElement('div');p.textContent=x.text;d.append(s,p);box.append(d)})}
+document.getElementById('journal-form').addEventListener('submit',e=>{e.preventDefault();const author=document.getElementById('journal-author').value.trim()||'someone';const text=document.getElementById('journal-text').value.trim();let a=load('journal');a.push({author,text,date:new Date().toLocaleDateString('ru-RU')});save('journal',a);document.getElementById('journal-text').value='';renderJournal()});renderDreams();renderJournal();
+
+// Closed envelopes: letters are revealed only after tapping a card.
+const letterBodies = [
+{title:'open when you miss me',html:'<p>я не знаю, в какой именно момент ты читаешь это письмо, но не грусти, котик ((</p><p>я рядом. почувствуй хотя бы на несколько минут себя ближе ко мне. не грусти, пожалуйста. 🪽</p>'},
+{title:'open when you feel sad',html:'<p>если ты открыла это письмо, значит, сегодня, наверное, не самый лучший день...</p><p>котик, не знаю, что именно произошло, но всё будет хорошо! что бы ни случилось, пожалуйста, не забывай, что я рядом. тебе не нужно всегда быть весёлой, я люблю тебя и в такие дни тоже. 💭</p>'},
+{title:'open when you doubt how much i love you',html:'<p>котик, если ты открыла это письмо, значит, тебе, наверное, нужно ещё раз напомнить, насколько сильно я тебя люблю.</p><p>я даже не знаю, как объяснить тебе, насколько ты важна для меня. ты занимаешь особенное место в моей жизни, и я очень дорожу тобой. пожалуйста, никогда не сомневайся в моих чувствах и не думай, что расстояние или какие-то обстоятельства могут изменить моё отношение к тебе.</p><p>я выбираю тебя каждый день, и очень надеюсь, что ты это чувствуешь. люблю тебя, моя девочка. 💗</p>'},
+{title:'open when we finally meet',html:'<p>ну что, котик, представляешь, ты наконец-то открыла это письмо, а мы уже встретились!!</p><p>мне даже сложно представить, сколько эмоций будет в этот момент. столько времени мы ждали, столько раз представляли нашу встречу, и вот она наконец произошла.</p><p>я очень хочу запомнить каждую мелочь: наши первые объятия, прогулки, разговоры ни о чём и просто возможность находиться рядом, а не по разные стороны экрана.</p><p>надеюсь, этот день станет одним из самых счастливых воспоминаний для нас обеих. и пусть после него у нас будет ещё очень много таких дней.</p><p>я безумно рада, что однажды мы всё-таки смогли оказаться рядом. люблю тебя, котик. 🪽</p>'}];
+const modal=document.getElementById('letter-modal'), content=document.getElementById('letter-content');
+document.querySelectorAll('[data-letter]').forEach(btn=>btn.addEventListener('click',()=>{const item=letterBodies[Number(btn.dataset.letter)];content.innerHTML='<h3>'+item.title+'</h3>'+item.html;modal.classList.add('open')}));
+function closeLetter(){modal.classList.remove('open')}document.getElementById('close-letter').addEventListener('click',closeLetter);modal.addEventListener('click',e=>{if(e.target===modal)closeLetter()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLetter()});
+// Shared calendar-based counters and daily prompt. No browser storage required.
+function daysBetween(a,b){return Math.floor((Date.UTC(b.getFullYear(),b.getMonth(),b.getDate())-Date.UTC(a.getFullYear(),a.getMonth(),a.getDate()))/86400000)}
+const metDate=new Date(2023,4,23), togetherDate=new Date(2023,11,12);
+function updateWidgets(){const n=new Date();document.getElementById('met-days').textContent=daysBetween(metDate,n).toLocaleString('ru-RU');document.getElementById('together-days').textContent=daysBetween(togetherDate,n).toLocaleString('ru-RU');document.getElementById('live-clock').textContent=n.toLocaleTimeString('ru-RU',{hour:'2-digit',minute:'2-digit'});document.getElementById('clock-date').textContent=n.toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric'});let next=new Date(n.getFullYear(),11,12);if(n>=next)next=new Date(n.getFullYear()+1,11,12);document.getElementById('anniversary-count').textContent=daysBetween(n,next).toLocaleString('ru-RU');}
+const tasks=['отправь ей песню, которая сегодня напоминает тебе о ней.','расскажи ей одну маленькую вещь, за которую ты благодарна сегодня.','найдите по одной фотографии или картинке, которая описывает ваше настроение.','задай ей вопрос, который давно хотела задать.','вспомните самый смешной момент за последнее время.','напиши ей короткое сообщение так, будто вы только познакомились.','выберите фильм или мультфильм, который однажды посмотрите вместе.','расскажите друг другу о маленькой мечте на ближайший месяц.','отправь голосовое с пожеланием спокойной ночи.','назовите по три вещи, которые хотите сделать при встрече.','поделитесь любимым воспоминанием этой недели.','придумайте название сегодняшнему дню, будто это глава вашей истории.','найдите общую песню для сегодняшнего настроения.','напишите друг другу по одному комплименту, который ещё не говорили.'];
+const dayIndex=Math.floor(Date.now()/86400000)%tasks.length;document.getElementById('daily-task').textContent=tasks[dayIndex];updateWidgets();setInterval(updateWidgets,30000);
+
+
+// Pinterest board: replace this one value with the public URL of your board.
+const PINTEREST_BOARD_URL = 'ВСТАВЬ_СЮДА_ССЫЛКУ_НА_ДОСКУ';
+function mountPinterestBoard(){
+  const host=document.getElementById('pinterest-board');
+  if(!host || !PINTEREST_BOARD_URL.startsWith('http')) return;
+  host.innerHTML='';
+  const pin=document.createElement('a');
+  pin.setAttribute('data-pin-do','embedBoard');
+  pin.setAttribute('data-pin-board-width','900');
+  pin.setAttribute('data-pin-scale-height','500');
+  pin.setAttribute('data-pin-scale-width','80');
+  pin.href=PINTEREST_BOARD_URL;
+  host.appendChild(pin);
+  if(!document.querySelector('script[data-pinterest-widget]')){
+    const script=document.createElement('script');script.async=true;script.defer=true;
+    script.src='https://assets.pinterest.com/js/pinit.js';script.setAttribute('data-pinterest-widget','true');
+    document.body.appendChild(script);
+  }else if(window.PinUtils && window.PinUtils.build){window.PinUtils.build();}
+}
+
+const coupons = [
+['вечер видеозвонка','время вместе','один вечер, который мы заранее оставим друг для друга.'],
+['свидание по видеосвязи','время вместе','я подготовлю маленькое онлайн-свидание, а тебе останется только прийти.'],
+['совместный просмотр фильма','время вместе','выбираем фильм и смотрим его одновременно, комментируя всё подряд.'],
+['вечер сериалов','время вместе','несколько серий любимого или совершенно нового сериала вместе.'],
+['ночной разговор обо всём','время вместе','разговор без спешки, случайных тем и необходимости куда-то торопиться.'],
+['завтрак вместе по видеосвязи','время вместе','каждая готовит себе что-нибудь вкусное, а завтракаем вместе.'],
+['совместное планирование нашего идеального дня','время вместе','придумаем день мечты от самого утра до последней вечерней мелочи.'],
+['час только для нас','время вместе','целый час без отвлечений, когда мы уделяем внимание только друг другу.'],
+['совместная игра','время вместе','ты выбираешь игру, а я присоединяюсь.'],
+['свидание-сюрприз от меня','время вместе','я сама придумаю формат нашего маленького свидания.'],
+['песня, посвящённая тебе','музыка','я выберу песню и расскажу, почему именно она у меня ассоциируется с тобой.'],
+['личный музыкальный плейлист','музыка','небольшая подборка песен, собранная специально для тебя.'],
+['вечер обмена песнями','музыка','по очереди включаем песни и рассказываем, почему выбрали именно их.'],
+['выбор песни для моего настроения','музыка','ты подбираешь песню, которая, по-твоему, лучше всего описывает моё настроение.'],
+['музыкальный вечер с историями','музыка','слушаем музыку и рассказываем истории, которые с ней связаны.'],
+['песня, которая напоминает мне о тебе','музыка','я отправлю тебе одну песню и объясню, что именно в ней напоминает о тебе.'],
+['совместное прослушивание альбома','музыка','выбираем альбом и слушаем его вместе от первой до последней песни.'],
+['музыкальная рекомендация без отговорок','музыка','я выбираю песню, которую ты хотя бы раз честно дослушаешь.'],
+['подборка песен для твоего настроения','музыка','маленький музыкальный набор под то, что ты сейчас чувствуешь.'],
+['наш новый общий саундтрек','музыка','добавим несколько песен в музыкальную историю наших отношений.'],
+['10 искренних комплиментов','внимание и забота','десять вещей, которые я действительно ценю и замечаю в тебе.'],
+['день особенного внимания','внимание и забота','сегодня я постараюсь сделать для тебя несколько приятных мелочей.'],
+['разговор о том, что тебя беспокоит','внимание и забота','я выслушаю тебя внимательно и без осуждения.'],
+['поддержка без непрошеных советов','внимание и забота','можно просто выговориться. я не буду пытаться немедленно всё исправить.'],
+['утреннее сообщение для настроения','внимание и забота','одно специально написанное сообщение, с которого приятно начать день.'],
+['вечер с выбранной тобой темой','внимание и забота','ты выбираешь тему, а мы можем обсуждать её сколько захочется.'],
+['ответы на любые вопросы обо мне','внимание и забота','можешь задать мне вопросы, на которые давно хотела получить ответ.'],
+['напоминание о том, как много ты значишь','внимание и забота','я расскажу, за что дорожу тобой и почему ты важна для меня.'],
+['день без споров из-за мелочей','внимание и забота','постараемся быть терпеливее друг к другу и не цепляться к пустякам.'],
+['исполнение одного небольшого желания','внимание и забота','одно небольшое и выполнимое желание, которое я постараюсь исполнить.'],
+['перечитать наши старые переписки','наши отношения','найдём старые сообщения и вспомним, какими мы были тогда.'],
+['воспоминания о начале отношений','наши отношения','поговорим о том, как всё начиналось и что запомнилось больше всего.'],
+['мой любимый момент с тобой','наши отношения','я подробно расскажу об одном из самых дорогих мне воспоминаний.'],
+['обсудить наше будущее','наши отношения','спокойно помечтаем и поговорим о том, чего хотим дальше.'],
+['создать новую совместную традицию','наши отношения','придумаем маленький ритуал, который будет только нашим.'],
+['вечер вопросов друг другу','наши отношения','задаём вопросы по очереди и отвечаем честно, без соревнования.'],
+['игра «насколько хорошо ты меня знаешь»','наши отношения','небольшая проверка того, сколько мелочей друг о друге мы запомнили.'],
+['нелепый тест на совместимость','наши отношения','проходим совершенно несерьёзный тест и обсуждаем результат.'],
+['обсудить, что мы хотим попробовать вместе','наши отношения','составим список новых занятий, которые было бы интересно разделить.'],
+['день наших воспоминаний','наши отношения','выберем несколько любимых моментов и снова их переживём в разговоре.'],
+['право выбрать мне аватарку','развлечения','ты выбираешь мою аватарку на один день. да, даже если она смешная.'],
+['выбор моего статуса на один день','развлечения','придумай мне статус, который я поставлю на целый день.'],
+['смешное голосовое сообщение','развлечения','запишу голосовое с заданной тобой интонацией или настроением.'],
+['совместный просмотр странного видео','развлечения','найдём самое странное видео и попробуем понять, что вообще происходит.'],
+['вечер мемов','развлечения','обмениваемся мемами и выбираем победителя вечера.'],
+['игра «угадай, о чём я думаю»','развлечения','я загадываю что-то, а ты пытаешься угадать с помощью вопросов.'],
+['20 случайных вопросов','развлечения','двадцать вопросов на самые разные темы, от серьёзных до абсурдных.'],
+['совместное прохождение онлайн-теста','развлечения','выбираем тест и проходим его одновременно.'],
+['придумать мне смешное прозвище','развлечения','у тебя есть право придумать мне новое прозвище на день.'],
+['вечер смешных фраз','развлечения','пытаемся общаться только мемными, нелепыми или выдуманными фразами.'],
+['поцелуй при встрече','романтика','купон на один долгожданный поцелуй при встрече, если обе этого захотим.'],
+['объятия при встрече','романтика','самые долгожданные объятия при встрече, без спешки.'],
+['наше первое свидание в реальности','романтика','свидание, которое мы однажды устроим, когда окажемся рядом.'],
+['медленный танец при встрече','романтика','один медленный танец под песню, которую выберем вместе.'],
+['вечер под звёздами','романтика','найдём красивое место и проведём там спокойный вечер.'],
+['романтическое свидание по моему сценарию','романтика','я подготовлю идею свидания и расскажу тебе о ней.'],
+['выбор места для будущего свидания','романтика','ты выбираешь место, которое мы внесём в список наших планов.'],
+['исполнение одной романтической мечты','романтика','выберем небольшую романтическую мечту, которую реально осуществить.'],
+['день особенной сентиментальности','романтика','я официально получаю разрешение быть особенно сентиментальной.'],
+['новый совместный ритуал','романтика','придумаем маленькую романтическую привычку только для нас.'],
+['прогулка по незнакомому городу','будущие встречи','исследуем новый город вместе, без строгого маршрута.'],
+['поход в уютное кафе','будущие встречи','выберем кафе и проведём там время вдвоём.'],
+['совместный поход в книжный магазин','будущие встречи','будем выбирать книги, рассматривать обложки и делиться находками.'],
+['фотопрогулка','будущие встречи','сделаем маленькую прогулку и сохраним её в фотографиях.'],
+['посещение красивого места','будущие встречи','выберем красивую локацию и обязательно доберёмся туда вместе.'],
+['день без планов','будущие встречи','никакого расписания: решаем всё по настроению и обстоятельствам.'],
+['выбор нашего будущего маршрута','будущие встречи','ты выбираешь маршрут для одной из наших будущих прогулок.'],
+['поездка, о которой мы мечтаем','будущие встречи','выберем направление и начнём планировать маленькое путешествие.'],
+['день новых впечатлений','будущие встречи','попробуем вместе что-то, чего раньше не делали.'],
+['свидание, которое будем вспоминать годами','будущие встречи','придумаем особенный день и постараемся сделать его незабываемым.'],
+['выбор фильма без возражений','маленькие желания','сегодня фильм выбираешь ты. я не спорю с жанром.'],
+['выбор игры','маленькие желания','ты выбираешь игру, в которую мы проведём время вместе.'],
+['выбор темы для разговора','маленькие желания','любая тема на твой выбор, даже самая неожиданная.'],
+['один маленький каприз','маленькие желания','одно небольшое желание, которое я смогу выполнить.'],
+['право первой выбрать песню','маленькие желания','сегодня музыкальный выбор полностью за тобой.'],
+['выбор следующего совместного занятия','маленькие желания','ты решаешь, чем мы займёмся в следующий свободный вечер.'],
+['дополнительный видеозвонок','маленькие желания','ещё один звонок сверх обычных планов, когда обе будем свободны.'],
+['продление нашего вечера','маленькие желания','если у нас есть время и силы, можем немного дольше не прощаться.'],
+['желание из моего списка','маленькие желания','выбери одно небольшое желание из списка, который я подготовлю.'],
+['последнее слово при выборе фильма','маленькие желания','окончательное решение о фильме сегодня остаётся за тобой.'],
+['мой любимый рассказ о тебе','особенные','я расскажу, какой момент или черта в тебе особенно дороги мне.'],
+['30 причин улыбнуться','особенные','получишь тридцать маленьких причин для хорошего настроения.'],
+['подборка вещей, напоминающих о тебе','особенные','соберу маленькую подборку образов, цветов, песен или деталей, которые ассоциируются с тобой.'],
+['как я представляю наше будущее','особенные','расскажу о нескольких вещах, которые мне хочется однажды разделить с тобой.'],
+['один секретный факт обо мне','особенные','расскажу тебе один факт, который ты, возможно, ещё не знаешь.'],
+['вечер наших любимых историй','особенные','вспомним истории, которые каждый раз хочется рассказывать снова.'],
+['выбор воспоминания для подробного обсуждения','особенные','ты выбираешь момент из нашей истории, а мы вспоминаем детали.'],
+['наше персональное мини-свидание','особенные','небольшое свидание, придуманное специально под наши интересы.'],
+['создание нового общего плейлиста','особенные','начнём музыкальную подборку, в которую каждая сможет добавлять любимое.'],
+['спонтанный совместный вечер','особенные','устроим что-нибудь приятное без долгой подготовки, если совпадут время и силы.'],
+['свидание, которое выбираешь ты, а организую я','редкие и особенные','ты выбираешь настроение или идею, а я беру на себя организацию.'],
+['исполнение желания, которое давно откладывали','редкие и особенные','вернёмся к одному небольшому желанию, которое всё никак не получалось осуществить.'],
+['день, который мы полностью спланируем вместе','редкие и особенные','составим план идеального совместного дня от начала до конца.'],
+['наше маленькое приключение','редкие и особенные','придумаем что-то новое и немного необычное для нас обеих.'],
+['повторение самого счастливого дня','редкие и особенные','попробуем повторить любимый день или хотя бы его самые приятные моменты.'],
+['создание новой общей традиции','редкие и особенные','придумаем традицию, которую захочется повторять снова.'],
+['желание при первой встрече','редкие и особенные','одно небольшое желание, которое мы постараемся исполнить, когда увидимся.'],
+['особенный день в честь нас','редкие и особенные','выделим день, чтобы отметить нашу историю и всё, что для нас важно.'],
+['свидание мечты','редкие и особенные','вместе придумаем свидание, которое давно хотелось устроить.'],
+['одно желание без срока годности','редкие и особенные','одно разумное желание, которое можно оставить на будущее и исполнить, когда получится.']
+];
+
+const couponGrid=document.getElementById('coupon-grid');
+const couponModal=document.getElementById('coupon-modal');
+const redeemedKey='ourLittleUniverseRedeemedCoupons_v1';
+let selectedCoupon=null;
+function redeemedCoupons(){try{return JSON.parse(localStorage.getItem(redeemedKey)||'[]')}catch{return []}}
+function setRedeemed(list){localStorage.setItem(redeemedKey,JSON.stringify(list))}
+function updateCouponProgress(){const count=redeemedCoupons().length;document.getElementById('coupon-progress').textContent=`${count} / 100 использовано`}
+function renderCoupons(){
+  const used=redeemedCoupons();couponGrid.innerHTML='';
+  coupons.forEach((coupon,index)=>{
+    const [title,category,description]=coupon;
+    const button=document.createElement('button');button.type='button';button.className='coupon-ticket'+(used.includes(index)?' used':'');
+    button.setAttribute('aria-label',`Купон ${index+1}: ${title}`);
+    const main=document.createElement('span');main.className='coupon-main';
+    const cat=document.createElement('span');cat.className='coupon-cat';cat.textContent=category;
+    const name=document.createElement('strong');name.className='coupon-title';name.textContent=title;
+    const sub=document.createElement('span');sub.className='coupon-sub';sub.textContent=used.includes(index)?'этот купон уже использован':'нажми, чтобы открыть билет';
+    main.append(cat,name,sub);
+    const stub=document.createElement('span');stub.className='coupon-stub';stub.textContent='our little ticket';
+    const number=document.createElement('span');number.className='coupon-number';number.textContent=`№ ${String(index+1).padStart(3,'0')}`;
+    button.append(main,stub,number);
+    if(used.includes(index)){const stamp=document.createElement('span');stamp.className='used-stamp';stamp.textContent='REDEEMED';button.append(stamp)}
+    button.addEventListener('click',()=>openCoupon(index));couponGrid.append(button);
+  });
+  updateCouponProgress();
+}
+function openCoupon(index){
+  selectedCoupon=index;const [title,category,description]=coupons[index];const used=redeemedCoupons().includes(index);
+  document.getElementById('coupon-detail-number').textContent=`${category.toUpperCase()} · COUPON ${String(index+1).padStart(3,'0')} / 100`;
+  document.getElementById('coupon-detail-title').textContent=title;
+  document.getElementById('coupon-detail-desc').textContent=description;
+  const use=document.getElementById('coupon-use');use.disabled=used;use.textContent=used?'уже использован ✓':'использовать ♡';
+  document.getElementById('coupon-detail-status').textContent=used?'этот купон уже был использован в этом браузере.':'купон одноразовый. перед использованием можно обсудить, когда вам будет удобно его исполнить.';
+  couponModal.classList.add('open');
+}
+function closeCoupon(){couponModal.classList.remove('open');selectedCoupon=null}
+document.getElementById('coupon-use').addEventListener('click',()=>{
+  if(selectedCoupon===null)return;
+  const used=redeemedCoupons();if(used.includes(selectedCoupon))return;
+  const title=coupons[selectedCoupon][0];
+  if(!confirm(`использовать купон «${title}»? повторно активировать его в этом браузере не получится.`))return;
+  used.push(selectedCoupon);setRedeemed(used);renderCoupons();openCoupon(selectedCoupon);
+});
+document.getElementById('coupon-close').addEventListener('click',closeCoupon);
+couponModal.addEventListener('click',e=>{if(e.target===couponModal)closeCoupon()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeCoupon();}});
+renderCoupons();
+// Pinterest embed will mount automatically after the board URL is supplied.
+mountPinterestBoard();
+
+</script></body></html>
